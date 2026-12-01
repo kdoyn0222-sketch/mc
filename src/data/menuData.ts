@@ -1,3 +1,7 @@
+import bigMacRealImg from '../assets/images/big_mac_real_1794895067602.jpg';
+import bestBurgerGrillImg from '../assets/images/best_burger_grill_1794895069991.jpg';
+import happyMealToysImg from '../assets/images/happy_meal_toys_1794895067484.jpg';
+import mcDeliveryTableImg from '../assets/images/mcdelivery_table_1794895069034.jpg';
 import {
   HappyMealToyWave,
   HappySnackItem,
@@ -5,10 +9,10 @@ import {
 } from '../types/menu';
 
 export const GENERATED_IMAGES = {
-  bigMacReal: '/src/assets/images/big_mac_real_1794895067602.jpg',
-  bestBurgerGrill: '/src/assets/images/best_burger_grill_1794895069991.jpg',
-  happyMealToys: '/src/assets/images/happy_meal_toys_1794895067484.jpg',
-  mcDeliveryTable: '/src/assets/images/mcdelivery_table_1794895069034.jpg',
+  bigMacReal: bigMacRealImg,
+  bestBurgerGrill: bestBurgerGrillImg,
+  happyMealToys: happyMealToysImg,
+  mcDeliveryTable: mcDeliveryTableImg,
 };
 
 export const HAPPY_SNACK_ITEMS: HappySnackItem[] = [
