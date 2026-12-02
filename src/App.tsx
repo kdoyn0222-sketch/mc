@@ -122,7 +122,7 @@ export default function App() {
 
   return (
     <div
-      className={`min-h-screen bg-[#F8F6F2] text-[#1E1E1E] pb-16 sm:pb-0 ${
+      className={`min-h-screen w-full overflow-x-clip bg-[#F8F6F2] text-[#1E1E1E] pb-16 sm:pb-0 ${
         easyReadMode ? 'easy-read-active' : ''
       }`}
     >
@@ -137,7 +137,7 @@ export default function App() {
         onNavigateSection={scrollToSection}
       />
 
-      <main>
+      <main className="w-full overflow-x-clip">
         <SmartToolbar
           timeZoneMode={timeZoneMode}
           activePeriod={activePeriod}

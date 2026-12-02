@@ -170,7 +170,7 @@ export const QuickFinderMatcher: React.FC<QuickFinderMatcherProps> = ({
 
           {/* Pool Filter Segmented Control */}
           <div
-            className="inline-flex items-center p-1 rounded-xl bg-[#1E1E1E]/6 border border-[#1E1E1E]/10 self-start sm:self-auto"
+            className="flex flex-wrap sm:inline-flex items-center gap-1 p-1 rounded-xl bg-[#1E1E1E]/6 border border-[#1E1E1E]/10 self-start sm:self-auto max-w-full"
             role="group"
             aria-label="뽑기 대상 버거 범위"
           >
@@ -200,7 +200,7 @@ export const QuickFinderMatcher: React.FC<QuickFinderMatcherProps> = ({
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
           {/* Left: Tactile Mini Capsule Gacha Machine */}
-          <div className="lg:col-span-5 rounded-2xl bg-white border border-[#1E1E1E]/12 p-5 sm:p-6 flex flex-col items-center justify-between">
+          <div className="lg:col-span-5 min-w-0 rounded-2xl bg-white border border-[#1E1E1E]/12 p-5 sm:p-6 flex flex-col items-center justify-between">
             <div className="w-full flex items-center justify-between text-xs font-semibold text-[#1E1E1E]/60 mb-2">
               <span>시그니처 캡슐 머신</span>
               <span className="font-mono-num">대상 {poolItems.length}종</span>
@@ -516,7 +516,7 @@ export const QuickFinderMatcher: React.FC<QuickFinderMatcherProps> = ({
           </div>
 
           {/* Right: Capsule Reveal Stage */}
-          <div className="lg:col-span-7 rounded-2xl bg-white border border-[#1E1E1E]/12 p-5 sm:p-7 flex flex-col justify-between">
+          <div className="lg:col-span-7 min-w-0 rounded-2xl bg-white border border-[#1E1E1E]/12 p-5 sm:p-7 flex flex-col justify-between">
             {phase === 'idle' && !drawnBurger && (
               <div className="flex-1 flex flex-col items-center justify-center text-center py-8 px-4 space-y-5">
                 <div className="w-20 h-20 rounded-full border-2 border-[#1E1E1E] overflow-hidden shadow-xs relative">

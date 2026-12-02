@@ -56,7 +56,7 @@ export const BestBurgerAndDelivery: React.FC<BestBurgerAndDeliveryProps> = ({
       >
         <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-stretch">
-            <div className="lg:col-span-5 rounded-2xl overflow-hidden border border-[#1E1E1E]/10 bg-[#1E1E1E] flex flex-col">
+            <div className="lg:col-span-5 min-w-0 rounded-2xl overflow-hidden border border-[#1E1E1E]/10 bg-[#1E1E1E] flex flex-col">
               <img
                 src={GENERATED_IMAGES.bestBurgerGrill}
                 alt="베스트 버거 고온 그릴에서 시어링되는 순쇠고기 패티와 녹은 치즈"
@@ -65,7 +65,7 @@ export const BestBurgerAndDelivery: React.FC<BestBurgerAndDeliveryProps> = ({
               />
             </div>
 
-            <div className="lg:col-span-7 flex flex-col justify-between space-y-6">
+            <div className="lg:col-span-7 min-w-0 flex flex-col justify-between space-y-6">
               <div>
                 <p className="text-xs font-bold text-[#DA291C] mb-1.5 keep-all">
                   베스트 버거 스토리
@@ -132,7 +132,7 @@ export const BestBurgerAndDelivery: React.FC<BestBurgerAndDeliveryProps> = ({
           className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8"
         >
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
-            <div className="lg:col-span-6 space-y-6">
+            <div className="lg:col-span-6 min-w-0 space-y-6">
               <div>
                 <p className="text-xs font-bold text-[#FFBC0D] tracking-wide mb-2 keep-all">
                   맥딜리버리 &amp; M오더 스마트 픽업
@@ -214,7 +214,7 @@ export const BestBurgerAndDelivery: React.FC<BestBurgerAndDeliveryProps> = ({
               </div>
             </div>
 
-            <div className="lg:col-span-6">
+            <div className="lg:col-span-6 min-w-0">
               <div className="rounded-2xl overflow-hidden border border-white/12 relative">
                 <img
                   src={GENERATED_IMAGES.mcDeliveryTable}
@@ -223,7 +223,7 @@ export const BestBurgerAndDelivery: React.FC<BestBurgerAndDeliveryProps> = ({
                   className="w-full h-72 sm:h-96 object-cover"
                 />
                 <div className="bg-gradient-to-t from-black/85 via-black/30 to-transparent absolute inset-x-0 bottom-0 p-5 flex items-end justify-between gap-4">
-                  <div>
+                  <div className="min-w-0">
                     <p className="text-xs font-bold text-[#FFBC0D]">
                       {activeStore.services.includes('McDelivery')
                         ? '맥딜리버리 주문 가능 매장'

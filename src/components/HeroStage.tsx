@@ -84,11 +84,11 @@ export const HeroStage: React.FC<HeroStageProps> = ({
             type="button"
             onClick={() => setSelectorOpen((prev) => !prev)}
             aria-expanded={selectorOpen}
-            className="w-full sm:w-auto inline-flex items-center justify-between gap-3 px-4 py-2.5 rounded-xl bg-white border border-[#1E1E1E]/15 hover:border-[#DA291C] text-sm font-bold text-[#1E1E1E] shadow-xs transition-all cursor-pointer"
+            className="w-full sm:w-auto max-w-full inline-flex items-center justify-between gap-3 px-4 py-2.5 rounded-xl bg-white border border-[#1E1E1E]/15 hover:border-[#DA291C] text-sm font-bold text-[#1E1E1E] shadow-xs transition-all cursor-pointer"
           >
-            <span className="flex items-center gap-2 keep-all text-left">
+            <span className="flex items-center gap-2 keep-all text-left min-w-0">
               <Layers className="w-4 h-4 text-[#DA291C] shrink-0" />
-              <span>
+              <span className="min-w-0">
                 버거를 선택해 2D 일러스트와 3D 분해 뷰를 확인하세요
               </span>
             </span>
@@ -158,7 +158,7 @@ export const HeroStage: React.FC<HeroStageProps> = ({
         {/* Main 2-Column Hero Split */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
           {/* Left Column: Active Signature Details */}
-          <div className="lg:col-span-5 flex flex-col justify-between space-y-6">
+          <div className="lg:col-span-5 min-w-0 flex flex-col justify-between space-y-6">
             <div className="space-y-4">
               <div className="flex flex-wrap items-center gap-2 text-xs font-semibold text-[#1E1E1E]/65">
                 <span className="text-[#DA291C] font-bold">시그니처 컬렉션</span>
@@ -321,10 +321,10 @@ export const HeroStage: React.FC<HeroStageProps> = ({
           </div>
 
           {/* Right Column: Interactive Lightweight 3-Mode Visual Stage */}
-          <div className="lg:col-span-7 flex flex-col">
-            <div className="relative z-50 flex flex-wrap items-center justify-between gap-2 mb-3">
+          <div className="lg:col-span-7 min-w-0 flex flex-col">
+            <div className="relative z-20 flex flex-wrap items-center justify-between gap-2 mb-3">
               <div
-                className="inline-flex items-center p-1 rounded-xl bg-white border border-[#1E1E1E]/12 shadow-xs"
+                className="flex flex-wrap sm:inline-flex items-center gap-1 p-1 rounded-xl bg-white border border-[#1E1E1E]/12 shadow-xs max-w-full"
                 role="tablist"
                 aria-label="버거 비주얼 스테이지 모드"
               >

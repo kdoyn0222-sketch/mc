@@ -666,7 +666,7 @@ export const BurgerArtwork: React.FC<BurgerArtworkProps> = ({
     >
       {/* Left/Center Dedicated Graphic Lane for 3D Burger Stack (shifted cleanly away from right label lane) */}
       <div
-        className="relative w-[50%] sm:w-[48%] shrink-0 stage-3d-perspective"
+        className="relative w-[46%] sm:w-[46%] shrink-0 stage-3d-perspective"
         style={{ height: `${stageHeight}px` }}
         aria-label={`${burgerName} 3D 분해 버거 레이어`}
       >
@@ -712,7 +712,7 @@ export const BurgerArtwork: React.FC<BurgerArtworkProps> = ({
 
       {/* Independent Right-Hand Recipe Labels DOM Container (z-40) — zero overlap */}
       <div
-        className="relative z-40 w-[50%] sm:w-[52%] shrink-0"
+        className="relative z-40 flex-1 min-w-0"
         style={{ height: `${stageHeight}px` }}
       >
         {layers.map((layer, index) => {

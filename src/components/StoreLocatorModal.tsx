@@ -176,9 +176,9 @@ export const StoreLocatorModal: React.FC<StoreLocatorModalProps> = ({
           </button>
         </div>
 
-        <div className="bg-white border-b border-[#1E1E1E]/10 px-5 sm:px-6 py-3.5 space-y-3 shrink-0">
+        <div className="bg-white border-b border-[#1E1E1E]/10 px-4 sm:px-6 py-3.5 space-y-3 shrink-0">
           <div className="flex flex-wrap items-center gap-2.5">
-            <div className="relative flex-1 min-w-[210px]">
+            <div className="relative flex-1 min-w-[180px]">
               <Search className="w-4 h-4 text-[#1E1E1E]/45 absolute left-3 top-1/2 -translate-y-1/2" />
               <input
                 type="text"
@@ -208,7 +208,7 @@ export const StoreLocatorModal: React.FC<StoreLocatorModalProps> = ({
           )}
 
           <div className="flex flex-wrap items-center justify-between gap-3">
-            <div className="flex items-center gap-1.5 overflow-x-auto pb-1">
+            <div className="flex items-center gap-1.5 overflow-x-auto pb-1 max-w-full">
               {REGIONS.map((region) => (
                 <button
                   key={region}
@@ -251,8 +251,8 @@ export const StoreLocatorModal: React.FC<StoreLocatorModalProps> = ({
           </div>
         </div>
 
-        <div className="flex-1 overflow-y-auto p-5 sm:p-6 grid grid-cols-1 lg:grid-cols-12 gap-5">
-          <div className="lg:col-span-5 flex flex-col gap-4">
+        <div className="flex-1 overflow-y-auto p-4 sm:p-6 grid grid-cols-1 lg:grid-cols-12 gap-5">
+          <div className="lg:col-span-5 min-w-0 flex flex-col gap-4">
             <div className="rounded-2xl bg-[#EAE5DC] border border-[#1E1E1E]/12 p-4 relative overflow-hidden min-h-[320px] flex flex-col justify-between">
               <div className="relative z-20 flex items-center justify-between gap-2">
                 <span className="text-xs font-bold text-[#1E1E1E] bg-white/90 px-2.5 py-1 rounded-md border border-[#1E1E1E]/10">

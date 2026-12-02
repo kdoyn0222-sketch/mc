@@ -195,8 +195,8 @@ export const BurgerDetailModal: React.FC<BurgerDetailModalProps> = ({
     >
       <div className="relative w-full max-w-4xl bg-[#F8F6F2] rounded-2xl border border-[#1E1E1E]/15 shadow-2xl overflow-hidden max-h-[92vh] flex flex-col">
         {/* Sticky Modal Header */}
-        <div className="bg-white border-b border-[#1E1E1E]/10 px-5 sm:px-7 py-4 flex items-center justify-between gap-4 shrink-0">
-          <div>
+        <div className="bg-white border-b border-[#1E1E1E]/10 px-4 sm:px-7 py-4 flex flex-wrap sm:flex-nowrap items-center justify-between gap-3 shrink-0">
+          <div className="min-w-0">
             <p className="text-xs font-bold text-[#DA291C]">
               {CATEGORY_LABELS[item.category]} · 상세 스펙 &amp; 커스터마이징
             </p>
@@ -208,11 +208,11 @@ export const BurgerDetailModal: React.FC<BurgerDetailModalProps> = ({
             </h2>
           </div>
 
-          <div className="flex items-center gap-2">
+          <div className="flex items-center gap-2 shrink-0 ml-auto">
             <button
               type="button"
               onClick={() => onViewIn3D(item)}
-              className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-[#FFBC0D] hover:bg-[#e5a800] text-[#1E1E1E] text-xs font-bold transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+              className="inline-flex items-center gap-1.5 px-3 sm:px-3.5 py-2 rounded-xl bg-[#FFBC0D] hover:bg-[#e5a800] text-[#1E1E1E] text-xs font-bold transition-colors whitespace-nowrap shrink-0 cursor-pointer"
             >
               <Box className="w-4 h-4 shrink-0" />
               <span className="keep-all">3D 분해 뷰로 보기</span>

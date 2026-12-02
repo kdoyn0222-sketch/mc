@@ -282,7 +282,7 @@ export const MenuCatalog: React.FC<MenuCatalogProps> = ({
         {selectedCategory === 'Happy Meal' && (
           <div className="mb-8 rounded-2xl border border-[#FFBC0D] bg-[#FFFDF4] p-5 sm:p-6">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
-              <div className="lg:col-span-4 rounded-xl overflow-hidden border border-[#1E1E1E]/10 bg-white">
+              <div className="lg:col-span-4 min-w-0 rounded-xl overflow-hidden border border-[#1E1E1E]/10 bg-white">
                 <img
                   src={GENERATED_IMAGES.happyMealToys}
                   alt="이달의 해피밀 토이 콜렉터 세트"
@@ -290,7 +290,7 @@ export const MenuCatalog: React.FC<MenuCatalogProps> = ({
                   className="w-full h-52 object-cover"
                 />
               </div>
-              <div className="lg:col-span-8 space-y-4">
+              <div className="lg:col-span-8 min-w-0 space-y-4">
                 <div className="flex flex-wrap items-center justify-between gap-2">
                   <div className="flex items-center gap-2 text-xs font-bold text-[#8C5A00]">
                     <Sparkles className="w-4 h-4 text-[#DA291C]" />
@@ -466,8 +466,8 @@ export const MenuCatalog: React.FC<MenuCatalogProps> = ({
                   </div>
 
                   <div className="mt-4 pt-4 border-t border-[#1E1E1E]/10 space-y-3">
-                    <div className="flex items-baseline justify-between gap-2">
-                      <div className="flex items-baseline gap-2.5">
+                    <div className="flex flex-wrap items-baseline justify-between gap-x-2 gap-y-1">
+                      <div className="flex flex-wrap items-baseline gap-x-2.5 gap-y-0.5">
                         <span className="font-mono-num text-base font-extrabold text-[#1E1E1E]">
                           {item.priceSingle.toLocaleString()}원
                         </span>
@@ -499,10 +499,10 @@ export const MenuCatalog: React.FC<MenuCatalogProps> = ({
                       <button
                         type="button"
                         onClick={() => onOpenDetailModal(item)}
-                        className="flex-1 inline-flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-xl bg-[#1E1E1E] hover:bg-[#DA291C] text-white text-xs font-bold transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+                        className="flex-1 min-w-0 inline-flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-xl bg-[#1E1E1E] hover:bg-[#DA291C] text-white text-xs font-bold transition-colors whitespace-nowrap cursor-pointer"
                       >
                         <SlidersHorizontal className="w-3.5 h-3.5 shrink-0" />
-                        <span>상세 스펙 &amp; 커스터마이징</span>
+                        <span className="truncate">상세 스펙 &amp; 커스터마이징</span>
                       </button>
 
                       <button
