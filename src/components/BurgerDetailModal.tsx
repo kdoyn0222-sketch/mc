@@ -179,7 +179,7 @@ export const BurgerDetailModal: React.FC<BurgerDetailModalProps> = ({
   const handleSimulateOrder = () => {
     const orderNumber = Math.floor(100 + Math.random() * 899);
     setOrderPlacedReceipt(
-      `M오더 #${orderNumber} 접수 완료 · ${activeStore.name}에서 약 ${activeStore.pickupMinutes}분 후 픽업 가능`
+      `[가상 체험] M오더 #${orderNumber} 시뮬레이션 완료 · ${activeStore.name} 예상 ${activeStore.pickupMinutes}분 (실제 주문 아님)`
     );
   };
 
@@ -318,6 +318,10 @@ export const BurgerDetailModal: React.FC<BurgerDetailModalProps> = ({
                 </div>
               ))}
             </div>
+
+            <p className="text-[11px] text-[#1E1E1E]/55 leading-relaxed keep-all">
+              ※ 영양성분 출처: 한국맥도날드 공식 홈페이지(mcdonalds.co.kr) 공개 영양성분표 참고 · 학생 과제용 가상 페이지(공식 아님)이며 재료 제외 시 변동 수치는 참고용 추정치입니다.
+            </p>
           </div>
 
           {/* Custom Recipe Ingredient Toggle (Removal Only) */}

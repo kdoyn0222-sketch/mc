@@ -60,6 +60,8 @@ export const BestBurgerAndDelivery: React.FC<BestBurgerAndDeliveryProps> = ({
               <img
                 src={GENERATED_IMAGES.bestBurgerGrill}
                 alt="베스트 버거 고온 그릴에서 시어링되는 순쇠고기 패티와 녹은 치즈"
+                loading="lazy"
+                decoding="async"
                 referrerPolicy="no-referrer"
                 className="w-full h-72 lg:h-full object-cover"
               />
@@ -219,6 +221,8 @@ export const BestBurgerAndDelivery: React.FC<BestBurgerAndDeliveryProps> = ({
                 <img
                   src={GENERATED_IMAGES.mcDeliveryTable}
                   alt="맥딜리버리로 안전하게 포장된 버거와 후렌치 후라이, 아이스 커피"
+                  loading="lazy"
+                  decoding="async"
                   referrerPolicy="no-referrer"
                   className="w-full h-72 sm:h-96 object-cover"
                 />

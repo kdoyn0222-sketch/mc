@@ -138,6 +138,21 @@ export default function App() {
       />
 
       <main className="w-full overflow-x-clip">
+        <div
+          role="note"
+          aria-label="비공식 학생 과제 안내"
+          className="pt-16 md:pt-20 bg-[#181818] text-white/90 border-b border-white/10"
+        >
+          <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8 py-2 flex flex-wrap items-center justify-between gap-x-4 gap-y-1 text-xs">
+            <p className="font-bold text-[#FFBC0D] keep-all">
+              학생 과제용 가상 페이지 · 공식 아님 (한국맥도날드와 무관한 학습용 프로젝트)
+            </p>
+            <p className="text-white/70 keep-all">
+              영양성분 출처: 한국맥도날드 공식 홈페이지(mcdonalds.co.kr) 공개 영양성분표 참고
+            </p>
+          </div>
+        </div>
+
         <SmartToolbar
           timeZoneMode={timeZoneMode}
           activePeriod={activePeriod}
@@ -187,55 +202,73 @@ export default function App() {
       </main>
 
       <footer className="bg-[#151515] text-white/70 border-t border-white/10 py-10">
-        <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
-          <div className="flex items-center gap-3">
-            <GoldenArchesLogo className="w-7 h-6 shrink-0" />
-            <div>
-              <p className="font-display text-sm font-bold text-white keep-all">
-                맥도날드 코리아 시그니처 메뉴 &amp; 매장 찾기
-              </p>
-              <p className="text-xs text-white/55 mt-0.5 keep-all">
-                영양성분 정보는 한국맥도날드 공식 표준 레시피 기준입니다.
-              </p>
+        <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
+          <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+            <div className="flex items-start gap-3">
+              <GoldenArchesLogo className="w-7 h-6 shrink-0 mt-0.5" />
+              <div>
+                <div className="flex flex-wrap items-center gap-2">
+                  <p className="font-display text-sm font-bold text-white keep-all">
+                    맥도날드 코리아 시그니처 메뉴 &amp; 매장 찾기
+                  </p>
+                  <span className="px-2 py-0.5 rounded bg-[#FFBC0D]/15 border border-[#FFBC0D]/40 text-[#FFBC0D] text-[11px] font-bold keep-all">
+                    학생 과제용 가상 페이지 · 공식 아님
+                  </span>
+                </div>
+                <p className="text-xs text-white/65 mt-1.5 leading-relaxed keep-all">
+                  본 웹사이트는 교육 및 학생 과제용으로 제작된 비공식 가상 페이지이며, 한국맥도날드(McDonald&apos;s Korea)와 제휴하거나 승인받은 공식 사이트가 아닙니다.
+                </p>
+              </div>
+            </div>
+
+            <div className="flex flex-wrap items-center gap-5 text-xs font-semibold shrink-0">
+              <button
+                type="button"
+                onClick={() => scrollToSection('signature-hero')}
+                className="hover:text-[#FFBC0D] cursor-pointer whitespace-nowrap"
+              >
+                시그니처 7종
+              </button>
+              <button
+                type="button"
+                onClick={() => scrollToSection('quick-finder')}
+                className="hover:text-[#FFBC0D] cursor-pointer whitespace-nowrap"
+              >
+                버거 뽑기
+              </button>
+              <button
+                type="button"
+                onClick={() => scrollToSection('menu-catalog')}
+                className="hover:text-[#FFBC0D] cursor-pointer whitespace-nowrap"
+              >
+                전체 메뉴
+              </button>
+              <button
+                type="button"
+                onClick={() => scrollToSection('best-burger-story')}
+                className="hover:text-[#FFBC0D] cursor-pointer whitespace-nowrap"
+              >
+                베스트 버거
+              </button>
+              <button
+                type="button"
+                onClick={() => setStoreLocatorOpen(true)}
+                className="hover:text-[#FFBC0D] cursor-pointer whitespace-nowrap"
+              >
+                매장 찾기
+              </button>
             </div>
           </div>
 
-          <div className="flex flex-wrap items-center gap-5 text-xs font-semibold">
-            <button
-              type="button"
-              onClick={() => scrollToSection('signature-hero')}
-              className="hover:text-[#FFBC0D] cursor-pointer whitespace-nowrap"
-            >
-              시그니처 7종
-            </button>
-            <button
-              type="button"
-              onClick={() => scrollToSection('quick-finder')}
-              className="hover:text-[#FFBC0D] cursor-pointer whitespace-nowrap"
-            >
-              버거 뽑기
-            </button>
-            <button
-              type="button"
-              onClick={() => scrollToSection('menu-catalog')}
-              className="hover:text-[#FFBC0D] cursor-pointer whitespace-nowrap"
-            >
-              전체 메뉴
-            </button>
-            <button
-              type="button"
-              onClick={() => scrollToSection('best-burger-story')}
-              className="hover:text-[#FFBC0D] cursor-pointer whitespace-nowrap"
-            >
-              베스트 버거
-            </button>
-            <button
-              type="button"
-              onClick={() => setStoreLocatorOpen(true)}
-              className="hover:text-[#FFBC0D] cursor-pointer whitespace-nowrap"
-            >
-              매장 찾기
-            </button>
+          <div className="pt-5 border-t border-white/10 text-xs text-white/55 space-y-1.5 leading-relaxed keep-all">
+            <p>
+              <strong className="text-white/80">영양성분 및 메뉴 출처:</strong>{' '}
+              한국맥도날드 공식 홈페이지(mcdonalds.co.kr) 공개 영양성분표 및 알레르기 유발 물질 안내 기준을 참고하여 작성했습니다. 재료 제외 시 계산되는 열량·나트륨 증감치와 포만감 지수는 학습용 추정 참고치이며 실제와 다를 수 있습니다.
+            </p>
+            <p>
+              <strong className="text-white/80">저작권 및 면책 안내:</strong>{' '}
+              페이지에 인용된 브랜드 로고, 메뉴명, 매장 정보의 권리는 모두 각 원저작권자(McDonald&apos;s Corporation / 한국맥도날드)에 있으며, 비상업적 학생 과제 시연 목적으로만 사용되었습니다. 매장별 혼잡도, 대기시간, 해피밀 재고, M오더 주문 기능은 실제 매장 시스템과 연동되지 않은 가상 시뮬레이션입니다.
+            </p>
           </div>
         </div>
       </footer>

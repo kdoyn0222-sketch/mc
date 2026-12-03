@@ -286,6 +286,8 @@ export const MenuCatalog: React.FC<MenuCatalogProps> = ({
                 <img
                   src={GENERATED_IMAGES.happyMealToys}
                   alt="이달의 해피밀 토이 콜렉터 세트"
+                  loading="lazy"
+                  decoding="async"
                   referrerPolicy="no-referrer"
                   className="w-full h-52 object-cover"
                 />

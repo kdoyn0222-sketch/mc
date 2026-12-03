@@ -208,6 +208,9 @@ export const CompareDrawer: React.FC<CompareDrawerProps> = ({
                 })}
               </tbody>
             </table>
+            <p className="mt-3 text-[11px] text-[#1E1E1E]/55 keep-all">
+              ※ 영양성분 출처: 한국맥도날드 공식 홈페이지(mcdonalds.co.kr) 공개 영양성분표 참고 · 학생 과제용 가상 페이지(공식 아님)
+            </p>
           </div>
         )}
       </div>

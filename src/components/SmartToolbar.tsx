@@ -59,7 +59,7 @@ export const SmartToolbar: React.FC<SmartToolbarProps> = ({
   const details = PERIOD_DETAILS[activePeriod];
 
   return (
-    <div className="pt-16 md:pt-20 bg-[#F8F6F2] border-b border-[#1E1E1E]/10">
+    <div className="bg-[#F8F6F2] border-b border-[#1E1E1E]/10">
       <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8 py-3">
         <div
           className={`rounded-xl border px-3.5 py-2.5 flex flex-wrap items-center justify-between gap-3 transition-colors duration-200 ${details.bannerBg}`}

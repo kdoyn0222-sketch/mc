@@ -445,6 +445,7 @@ export const HeroStage: React.FC<HeroStageProps> = ({
                         <img
                           src={activeBurger.realPhotoComparison}
                           alt={`${activeBurger.name} 실제 스튜디오 비교 사진`}
+                          decoding="async"
                           referrerPolicy="no-referrer"
                           className="w-full h-56 object-cover"
                         />
