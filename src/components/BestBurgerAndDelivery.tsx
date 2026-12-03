@@ -70,7 +70,7 @@ export const BestBurgerAndDelivery: React.FC<BestBurgerAndDeliveryProps> = ({
             <div className="lg:col-span-7 min-w-0 flex flex-col justify-between space-y-6">
               <div>
                 <p className="text-xs font-bold text-[#DA291C] mb-1.5 keep-all">
-                  베스트 버거 스토리
+                  베스트 버거 스토리 · 좌측 연출 사진: AI 생성 이미지
                 </p>
                 <h2
                   className="font-display font-extrabold text-[#1E1E1E] tracking-tight keep-all"
@@ -234,7 +234,7 @@ export const BestBurgerAndDelivery: React.FC<BestBurgerAndDeliveryProps> = ({
                         : '매장 식사 & 테이크아웃 전용 매장'}
                     </p>
                     <p className="text-sm font-semibold text-white keep-all">
-                      {activeStore.name.replace('맥도날드 ', '')} 보온 안심 패키징 출발
+                      {activeStore.name.replace('맥도날드 ', '')} 보온 안심 패키징 출발 · AI 생성 이미지
                     </p>
                   </div>
                   <button

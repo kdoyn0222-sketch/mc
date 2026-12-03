@@ -260,7 +260,40 @@ export default function App() {
             </div>
           </div>
 
-          <div className="pt-5 border-t border-white/10 text-xs text-white/55 space-y-1.5 leading-relaxed keep-all">
+          {/* Credits: 내가 한 일 · AI가 한 일 · 출처 · AI 생성 이미지 표시 */}
+          <div className="pt-5 border-t border-white/10 space-y-3">
+            <h2 className="font-display text-xs font-extrabold uppercase tracking-wider text-[#FFBC0D]">
+              Credits
+            </h2>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs leading-relaxed keep-all">
+              <div className="min-w-0 rounded-xl bg-white/5 border border-white/10 p-3.5 space-y-1">
+                <p className="font-bold text-white">내가 한 일</p>
+                <p className="text-white/65">
+                  프로젝트 주제 및 화면 기능 기획, 한국맥도날드 실제 레시피·추가 토핑 불가 규정 검수, 랜덤 버거 뽑기·한글화·모바일 반응형·GitHub Pages 배포 개선 요청 및 검수
+                </p>
+              </div>
+              <div className="min-w-0 rounded-xl bg-white/5 border border-white/10 p-3.5 space-y-1">
+                <p className="font-bold text-white">AI가 한 일</p>
+                <p className="text-white/65">
+                  React + TypeScript 기반 웹 UI 설계 및 구현, 2D 일러스트·3D 분해 뷰 SVG 제작, 영양 계산기·매장 찾기·모바일 반응형 수정 및 배포 워크플로 구성
+                </p>
+              </div>
+              <div className="min-w-0 rounded-xl bg-white/5 border border-white/10 p-3.5 space-y-1">
+                <p className="font-bold text-white">출처</p>
+                <p className="text-white/65">
+                  메뉴·레시피·영양성분·알레르기·매장 정보는 한국맥도날드 공식 홈페이지(mcdonalds.co.kr) 공개 자료를 참고했습니다. (학생 과제용 가상 페이지 · 공식 아님)
+                </p>
+              </div>
+              <div className="min-w-0 rounded-xl bg-white/5 border border-white/10 p-3.5 space-y-1">
+                <p className="font-bold text-white">AI로 만든 이미지 표시</p>
+                <p className="text-white/65">
+                  페이지 내 사용된 실물 버거 사진, 베스트 버거 그릴 사진, 맥딜리버리 테이블 사진, 해피밀 토이 사진 등 4장의 사진은 모두 AI로 생성한 이미지입니다.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div className="pt-4 border-t border-white/10 text-xs text-white/55 space-y-1.5 leading-relaxed keep-all">
             <p>
               <strong className="text-white/80">영양성분 및 메뉴 출처:</strong>{' '}
               한국맥도날드 공식 홈페이지(mcdonalds.co.kr) 공개 영양성분표 및 알레르기 유발 물질 안내 기준을 참고하여 작성했습니다. 재료 제외 시 계산되는 열량·나트륨 증감치와 포만감 지수는 학습용 추정 참고치이며 실제와 다를 수 있습니다.

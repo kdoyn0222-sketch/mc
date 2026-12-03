@@ -450,7 +450,7 @@ export const HeroStage: React.FC<HeroStageProps> = ({
                           className="w-full h-56 object-cover"
                         />
                         <div className="px-3 py-2 text-xs font-semibold text-[#1E1E1E]/75 bg-white border-t border-[#1E1E1E]/10">
-                          스튜디오 실물 사진 · {activeBurger.name}
+                          스튜디오 실물 사진 · {activeBurger.name} (AI 생성 이미지)
                         </div>
                       </div>
                       <div className="rounded-xl border border-[#1E1E1E]/10 bg-[#F8F6F2] p-4 flex flex-col items-center justify-center h-full">

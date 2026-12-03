@@ -296,7 +296,7 @@ export const MenuCatalog: React.FC<MenuCatalogProps> = ({
                 <div className="flex flex-wrap items-center justify-between gap-2">
                   <div className="flex items-center gap-2 text-xs font-bold text-[#8C5A00]">
                     <Sparkles className="w-4 h-4 text-[#DA291C]" />
-                    <span>이달의 해피밀 토이 프리뷰</span>
+                    <span>이달의 해피밀 토이 프리뷰 (AI 생성 이미지)</span>
                   </div>
                   <span className="font-mono-num text-xs font-bold text-[#1E1E1E]">
                     {activeStore.name.replace('맥도날드 ', '')} 재고:{' '}
