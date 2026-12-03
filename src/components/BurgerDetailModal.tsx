@@ -272,6 +272,10 @@ export const BurgerDetailModal: React.FC<BurgerDetailModalProps> = ({
                 ))}
               </div>
             </div>
+
+            <p className="text-[11px] text-[#1E1E1E]/55 leading-relaxed keep-all">
+              ※ 영양성분 출처: 한국맥도날드 공식 홈페이지(mcdonalds.co.kr) 공개 영양성분표 참고 · 학생 과제용 가상 페이지(공식 아님)이며 재료 제외 시 변동 수치는 참고용 추정치입니다.
+            </p>
           </div>
 
           {/* Portion & Satiety Meter + Live Nutrition Table */}
