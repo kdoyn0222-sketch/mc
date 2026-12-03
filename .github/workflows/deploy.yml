@@ -24,7 +24,7 @@ jobs:
       - name: Set up Node
         uses: actions/setup-node@v4
         with:
-          node-version: lts/*
+          node-version: '22'
 
       - name: Install dependencies
         run: npm install
@@ -46,6 +46,7 @@ jobs:
         with:
           name: github-pages
           path: './dist'
+          include-hidden-files: true
 
   deploy:
     needs: build
